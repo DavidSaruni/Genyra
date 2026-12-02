@@ -281,7 +281,7 @@
             </div>
 
             <div class="{{ $fig }} wf-rise min-w-0 flex-[1_1_480px] bg-white" style="--i:2">
-                <div class="{{ $fl }}"><span>Integrated delivery model</span><span>v2026</span></div>
+                <div class="{{ $fl }}"><span>Integrated delivery model</span></div>
                 <div class="flex w-full flex-col sm:flex-row sm:items-center">
                     <div class="flex min-w-0 flex-1 flex-col gap-3">
                         @foreach([['01','Strategy and QMS','#svc-01'],['02','Program Design and Implementation','#svc-02'],['03','Medical Technologies','#svc-03'],['04','Metrology and Calibration','#svc-04']] as [$n,$t,$h])
