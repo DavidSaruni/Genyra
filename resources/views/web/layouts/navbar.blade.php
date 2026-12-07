@@ -62,7 +62,7 @@
                                     <li><a href="{{ route('our-story') }}" class="text-gray-600 text-sm hover:text-blue-600">Our Story</a></li>
                                     <li><a href="{{ route('vission-mission') }}" class="text-gray-600 text-sm hover:text-blue-600">Vision & Mission</a></li>
                                      <!-- Corporate Profile -->
-                                    <li><a href="{{ asset('downloads/genyra Group Corporate Profile.pdf') }}" class="text-gray-600 text-sm hover:text-blue-600">Corporate Profile (PDF)</a></li>
+                                    <li><a href="{{ asset('downloads/genyra Group Corporate Profile A.pdf') }}" class="text-gray-600 text-sm hover:text-blue-600">Corporate Profile (PDF)</a></li>
                                 </ul>
                             </div>
 
